@@ -137,9 +137,9 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "t1",          date: "2025-01-15",          title: "Increíble",          quote: "El mejor sitio de brasa.",          tag: "5 estrellas",          avatarSrc: "http://img.b2bpic.net/free-photo/man-presents-girl-ring_1398-4220.jpg"},
+          id: "t1",          name: "Juan Perez",          date: "2025-01-15",          title: "Increíble",          quote: "El mejor sitio de brasa.",          tag: "5 estrellas",          avatarSrc: "http://img.b2bpic.net/free-photo/man-presents-girl-ring_1398-4220.jpg"},
         {
-          id: "t2",          date: "2025-01-20",          title: "Maravilloso",          quote: "Calidad inigualable.",          tag: "5 estrellas",          avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-with-coffee-cup_23-2149005429.jpg"}
+          id: "t2",          name: "Maria Gomez",          date: "2025-01-20",          title: "Maravilloso",          quote: "Calidad inigualable.",          tag: "5 estrellas",          avatarSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-with-coffee-cup_23-2149005429.jpg"}
       ]}
       title="Opiniones de clientes"
       description="Lo que nuestros comensales dicen de nosotros."
